@@ -25,127 +25,7 @@
     <title>ContaGotas</title>
 
     <!-- CSS específico desta página -->
-    <style>
-        .contact-form {
-            display: block;
-        }
-
-        .alert-banner {
-            display: block;
-            text-align: center;
-            color: red;
-        }
-
-        .contact-form label {
-            display: block;
-            padding: 0 .25rem .25rem .25rem;
-        }
-
-        /* Padrão para formulário inválido */
-        .contact-form input,
-        .contact-form textarea,
-        .contact-form button {
-            /* Força a mesma fonte e tamanho do resto do site */
-            font-family: inherit;
-            font-size: inherit;
-            padding: .5rem 1rem;
-            border: none;
-            border-radius: .3rem;
-        }
-
-        /* Padrão para formulário inválido */
-        .contact-form input,
-        .contact-form textarea {
-            width: 100%;
-            border: 1px solid red;
-            border-bottom: 3px solid red;
-            background-color: rgb(255, 205, 205);
-        }
-
-        /* Padrão para o botão de envio com formulário inválido */
-        .contact-form button {
-            padding: 1rem;
-            background-color: grey;
-            color: white;
-            /* Bloqueia a ação normal do elemento */
-            pointer-events: none;
-        }
-
-        .contact-form textarea {
-            height: 6rem;
-            resize: vertical;
-        }
-
-        /* Quando o campo for válido */
-        .contact-form input:valid,
-        .contact-form textarea:valid {
-            background-color: rgb(225, 225, 255);
-            border: 1px solid blue;
-            border-bottom: 3px solid blue;
-        }
-
-        /* Botão de enviar quando o formulário for válido */
-        .contact-form:valid button {
-            background-color: steelblue;
-            pointer-events: all;
-            cursor: pointer;
-        }
-
-        /* Barra auxiliar */
-        .contact-side {
-            background-color: #efefef;
-            margin-top: 3rem;
-            border-top: 3px dotted grey;
-            padding: 0 1rem;
-        }
-
-        .contact-side ul {
-            list-style: none;
-            padding-left: 1rem;
-            line-height: 3;
-        }
-
-        .contact-side li a {
-            display: flex;
-            align-items: center;
-        }
-
-        .contacts-qrcode {
-            display: block;
-            margin: 2rem auto 0 auto;
-            width: 100%;
-            max-width: auto;
-            height: auto;
-        }
-
-        .divider {
-            width: 1rem;
-            height: 1rem;
-        }
-
-
-        /* Quando a largura da tela for de 768px ou mais */
-        @media screen and (min-width: 768px) {
-
-            .contacts {
-                display: flex;
-            }
-
-            .contact-form {
-                flex-grow: 1;
-                margin-right: 1rem;
-            }
-
-            .contact-side {
-                max-width: 250px;
-                min-width: 250px;
-                margin-top: 0;
-                border: none;
-                border-left: 3px dotted grey;
-            }
-
-        }
-    </style>
+    <link rel="stylesheet" href="css/contact.css">
 </head>
 
 <body>
@@ -212,7 +92,7 @@
                     Se prefrir use outro método de contato:
                     <ul>
                         <li>
-                            <a href="https://ws.me" target="_blank">
+                            <a href="https://api.whatsapp.com/send?phone=5521998877665&text=Ol%C3%A1%21%20Gostaria%20de%20falar%20com%20voc%C3%AAs%20sobre%20" target="_blank">
                                 <i class="fa-brands fa-square-whatsapp fa-fw fa-2x"></i>
                                 <span>WhatsApp</span>
                             </a>
@@ -220,7 +100,7 @@
                         <li>
                             <a href="tel:219988776665" target="_blank">
                                 <i class="fa-solid fa-phone fa-fw fa-2x"></i>
-                                <span>(21) 9988-77666</span>
+                                <span>Telefone</span>
                             </a>
                         </li>
                         <li>

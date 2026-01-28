@@ -66,8 +66,7 @@ header {
     background-color: rgb(255, 255, 255);
     display: flex;
     align-items: center;
-    margin: .5rem .5rem 0 .5rem;
-    border-radius: .5rem;
+    margin: 0 .5rem;
 }
 
 header div {
@@ -95,29 +94,59 @@ nav {
     background-color: black;
     display: flex;
     justify-content: end;
-    border-radius: .5rem;
-    margin: .5rem;
+    border-radius: 0 0 .5rem .5rem;
+    margin: 0 .5rem .5rem .5rem;
+    border-top: 1px dotted white;
 }
 
 nav a {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     color: white;
     text-decoration: none;
     padding: .8rem;
     transition: .2s;
 }
 
+nav a.active {
+    background-color: #454545;
+    border-bottom: 3px solid orangered;
+}
+
+nav a i {
+    font-size: 2rem;
+    margin-bottom: .45rem;
+}
+
 nav a:first-child {
     margin-right: auto;
-    border-radius: .49rem 0 0 .49rem;
+    border-bottom-left-radius: .5rem;
 }
 
 nav a:last-child {
-    border-radius: 0 .5rem .5rem 0;
+    border-bottom-right-radius: .5rem;
 }
 
 nav a:hover {
     background-color: white;
     color: black;
+}
+
+@media screen and (min-width: 575px) {
+
+    nav a {
+        flex-direction: row;           
+    }
+
+    nav a i {
+        font-size: 1.2rem;
+        margin-bottom: 0;
+        margin-right: .35rem;
+    }
+
 }
 
 /* Conteúdo principal */
@@ -134,8 +163,8 @@ main {
 
 footer {
     background-color: black;
-    margin: 0 .5rem .5rem .5rem;
-    border-radius: .5rem;
+    margin: 0 .5rem;
+    border-radius: .5rem .5rem 0 0;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -148,7 +177,7 @@ footer a {
 }
 
 footer a:hover {
-    color: orangered;
+    color: rgb(155, 202, 240);
 }
 
 footer i {
